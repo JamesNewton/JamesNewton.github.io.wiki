@@ -73,6 +73,11 @@ http://techref.massmind.org/techref/esp-8266.htm
 ## Arduino IDE (Integrated Development Environment)
 
 Download the IDE from:<BR>
-https://www.arduino.cc/en/main/software
+https://www.arduino.cc/en/main/software <br>
+And install it on your PC. Hopefully you did this before class, as it can take a while. Maybe we can install it quickly via USB FLASH drive? 
 
-And install it on your PC. Hopefully you did this before class, as it can take a while. 
+Once it's installed, start it, and update the board support files:
+1. Click `File`, `Preferences` and go to `Additional Board Manager URLs`
+2. Copy in: `http://arduino.esp8266.com/stable/package_esp8266com_index.json`
+3. Click `Tools`, `Board: (whatever)` and `Boards Manager`. Let it load, then search for "esp8266", click it and install it. 
+4. Click `Tools`, `Board: (whatever)` again and change it to `NodeMCU 1.0 (ESP-12E Module`
