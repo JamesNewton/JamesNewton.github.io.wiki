@@ -14,5 +14,6 @@ What you need:
 
 ## Parts
 
-USB A to micro B cable (short) ![](https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/USBAmicroB.png)
+USB A to micro B cable (short) 
+<BR>![Short USB A to micro B cable](https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/USBAmicroB.png)
 
