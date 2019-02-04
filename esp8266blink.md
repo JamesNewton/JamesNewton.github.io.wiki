@@ -1,4 +1,13 @@
-# Introduction to Arduino w/ ESP-8266
+## Introduction to Arduino w/ ESP-8266
+
+_If you haven't, please goto:<br>_
+_www.arduino.cc <br>_
+_and click "Software", "Downloads", then scroll down and install the IDE._
+
+[Presentation](https://jamesnewton.github.io/class/presentESP8266blink.html), [Source](https://github.com/JamesNewton/JamesNewton.github.io/wiki/esp8266blink)
+
+---
+
 ### Part 1: Blink!
 
 Learn to program an Arduino compatible ESP-8266 micro-controller to blink a lights with any pattern you can imagine. 
@@ -22,3 +31,48 @@ What you need:
 <a href="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/NodeMCU.jpg"><img width=240 alt="NodeMCU" src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/NodeMCU.jpg"></a>
 
 ---
+
+## Arduinos. Are. Everywhere.
+
+Our world today depends on Microcontrollers like the Arduino, 
+from iPods to Power Stations, Laptops to Defibrillator Paddles. 
+Arduinos control most 3D printers, Quadcopters, and much more!
+
+But how do they work? How can you use them? Can you make stuff light up, blink, throb, move, and come to life? YES! Because Arduinos can be very fun. And each part of it is easy.
+
+This class will cover the basics, teach you to program a low cost but amazingly powerful Arduino clone, and provide you with some options for learning and doing more.
+
+---
+
+## What's an Arduino?
+
+Arduino is a family of little electronic brains, starting with the UNO back in 2005, to give students an inexpensive and easy way to program. It's an open-source design with USB programming, and lots of pins for input and output (IO): digital, analog, and PWM / RC servo. A simple integrated development environment (IDE) supports C or C++ code for all the versions.
+
+Versions are available for $5 to $80 dollars pre-assembled or as kits. You can also make your own.
+
+http://www.instructables.com/id/20-Unbelievable-Arduino-Projects/ 
+
+---
+
+## ESP-8266 / NodeMCU
+
+The ESP-8266 is a closed source device that was never intended to be an Arduino programmable unit. Hackers reverse engineered it and found a way to make it work. It not only has all the standard Arduino IO stuff, but it also has WiFi! As it, it can connect to WiFi, it can _provide_ WiFi... it can even serve web pages! Yeah, it's a _Web Server_ for $5. But it doesn't have a USB connector.
+
+The ESP-8266 "ESP-12" version was added to an open source PCB called "NodeMCU" which adds on the USB connector, and LED, and a few other cool things. Makes it easy for us to work with it. 
+
+http://techref.massmind.org/techref/esp-8266.htm 
+
+---
+
+## NodeMCU pins
+
+<img alt="NodeMCU" src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/NodeMCU.jpg">
+
+---
+
+## Arduino IDE (Integrated Development Environment)
+
+Download the IDE from:<BR>
+https://www.arduino.cc/en/main/software
+
+And install it on your PC. Hopefully you did this before class, as it can take a while. 
