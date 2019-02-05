@@ -25,11 +25,11 @@ What you need:
 
 <table align="right" style="align:right"><tr><td>
 <b>NodeMCU v1</b><br>
-<a href="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/NodeMCU.jpg"><img width=240 alt="NodeMCU" src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/NodeMCU.jpg"></a> </td></tr></table>
-
-**USB A to micro B cable (short)**<br>
+<a href="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/NodeMCU.jpg"><img width=240 alt="NodeMCU" src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/NodeMCU.jpg"></a> </td><td>
+<b>USB A to micro B cable (short)</b><br>
 <img width=240 alt="Short USB A to micro B cable" src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/USBAmicroB.png">
 <br><A href="http://www.adafruit.com/products/592">^</A> <A href="http://www.monoprice.com/Product/?c_id=103&cp_id=10303&cs_id=1030307&p_id=5137&seq=1&format=2">^</A>
+</td></tr></table>
 
 ---
 
@@ -77,7 +77,7 @@ Download the IDE from:<BR>
 https://www.arduino.cc/en/main/software <br>
 And install it on your PC. Hopefully you did this before class, as it can take a while. Maybe we can install it quickly via USB FLASH drive? 
 
-<img src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsManager.png" align="right" style="align: right;">Once it's installed, start it, and update the board support files:
+<img width=240 src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsManager.png" align="right" style="align: right;">Once it's installed, start it, and update the board support files:
 1. Click `File`, `Preferences` and go to `Additional Board Manager URLs`
 2. Copy in: `http://arduino.esp8266.com/stable/package_esp8266com_index.json`
 3. Click `Tools`, `Board: (whatever)` and `Boards Manager`. Let it load, then search for "esp8266", click it and install it. 
