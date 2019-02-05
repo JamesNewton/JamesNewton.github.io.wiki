@@ -71,13 +71,13 @@ http://techref.massmind.org/techref/esp-8266.htm
 
 ---
 
-## Arduino IDE (Integrated Development Environment)
+## Arduino IDE 
 
-<a href="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsManager.png"><img width=240 src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsManager.png" align="right" style="align: right;"></a>Download the IDE from:<BR>
+<a href="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsManager.png"><img width=240 src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsManager.png" align="right" style="align: right;"></a>Download the IDE (Integrated Development Environment) from:<BR>
 https://www.arduino.cc/en/main/software <br>
 And install it on your PC. If it's taking too long, we can install it quickly via USB FLASH drive.
 
-Once it's installed, start it, and update the board support files:
+Once it's installed, start it, and update the boards:
 1. Click `File`, `Preferences` and go to `Additional Board Manager URLs`
 
 2. Copy in: <br>`http://arduino.esp8266.com/stable/package_esp8266com_index.json`
@@ -88,3 +88,4 @@ Once it's installed, start it, and update the board support files:
 
 4. Click `Tools`, `Board: (whatever)` again and change it to `NodeMCU 1.0 (ESP-12E Module`
 
+<img  src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardESP8266.png">
