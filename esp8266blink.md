@@ -88,4 +88,4 @@ Once it's installed, start it, and update the boards:
 
 4. Click `Tools`, `Board: (whatever)` again and change it to `NodeMCU 1.0 (ESP-12E Module`
 
-<img  src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardESP8266.png">
+<img  src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsESP8266.png">
