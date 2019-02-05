@@ -75,7 +75,7 @@ http://techref.massmind.org/techref/esp-8266.htm
 
 <a href="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsManager.png"><img width=240 src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsManager.png" align="right" style="align: right;"></a>Download the IDE from:<BR>
 https://www.arduino.cc/en/main/software <br>
-And install it on your PC. Hopefully you did this before class, as it can take a while. Maybe we can install it quickly via USB FLASH drive? 
+And install it on your PC. If it's taking too long, we can install it quickly via USB FLASH drive.
 
 Once it's installed, start it, and update the board support files:
 1. Click `File`, `Preferences` and go to `Additional Board Manager URLs`
