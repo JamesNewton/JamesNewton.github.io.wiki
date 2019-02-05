@@ -82,3 +82,4 @@ Once it's installed, start it, and update the board support files:
 2. Copy in: <br>`http://arduino.esp8266.com/stable/package_esp8266com_index.json`
 3. Click `Tools`, `Board: (whatever)` and `Boards Manager`. Let it load, then search for "esp8266", click it and install it. 
 4. Click `Tools`, `Board: (whatever)` again and change it to `NodeMCU 1.0 (ESP-12E Module`
+<img src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardManager.png">
