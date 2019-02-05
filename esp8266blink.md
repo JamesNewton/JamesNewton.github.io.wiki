@@ -78,15 +78,15 @@ https://www.arduino.cc/en/main/software <br>
 And install it on your PC. If it's taking too long, we can install it quickly via USB FLASH drive.
 
 Once it's installed, start it, and update the boards:
-1. Click `File`, `Preferences` and go to `Additional Board Manager URLs`
+- Click `File`, `Preferences` and go to `Additional Board Manager URLs`
 
-2. Copy in: <br>`http://arduino.esp8266.com/stable/package_esp8266com_index.json`
+- Copy in: <br>`http://arduino.esp8266.com/stable/package_esp8266com_index.json`
 
 <a href="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardManager.png"><img width=240 src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardManager.png" align="right" style="align:right;"></a>
 
-3. Click `Tools`, `Board: (whatever)` and `Boards Manager`. Let it load, then search for "esp8266", click it and install it. 
+- Click `Tools`, `Board: (whatever)` and `Boards Manager`. Let it load, then search for "esp8266", click it and install it. 
 
-<img  src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsESP8266.png">
+<img width=320 src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsESP8266.png">
 
 ---
 
@@ -100,14 +100,14 @@ The `Port:` should be greyed out, or it should show something that isn't right, 
 
 The rest should default correctly. Check that it looks like this:
 
-<img  src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardManager.png">
+<img width=590 src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardManager.png">
 
 
 ---
 
 ## First Program!
 
-Click `File` / `Examples` / `Basics` / `Blink`
+Click `File` / `Examples` / `01.Basics` / `Blink`
 
 Scroll down to the bottom:
 ````
@@ -125,6 +125,7 @@ void loop() {
   delay(1000);                       // wait for a second
 }
 ````
+Try reading through that and guess what it will do. Hint: The delay is expressed in 1/1000 of a second. 
 
 ---
 
@@ -132,7 +133,7 @@ void loop() {
 
 Plug in the NodeMCU via the USB cable to your computer. Wait for a while to make sure the computer see's the unit and installs the driver for it. That should happen automatically. 
 
-Now check the `Tools` menu to see if the `Port:` setting has changed. The new port is your NodeMCU. If it doesn't show up, please ask for help.
+Now check the `Tools` menu to see if the `Port:` setting has changed. The new port is your NodeMCU so select that if it isn't already. If it doesn't show up, please ask for help.
 
 Click `Sketch` / `Upload` or press Ctrl+U or click the Arrow icon next to the Check icon at the top of the editor window.  
 
