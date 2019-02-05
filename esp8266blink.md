@@ -86,6 +86,55 @@ Once it's installed, start it, and update the boards:
 
 3. Click `Tools`, `Board: (whatever)` and `Boards Manager`. Let it load, then search for "esp8266", click it and install it. 
 
-4. Click `Tools`, `Board: (whatever)` again and change it to `NodeMCU 1.0 (ESP-12E Module`
-
 <img  src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsESP8266.png">
+
+---
+
+## NodeMCU, I choose YOU!
+
+Click `Tools`, `Board: (whatever)` again and change it to `NodeMCU 1.0 (ESP-12E Module`
+
+Set the `Upload Speed:` to `115200`
+
+The `Port:` should be greyed out, or it should show something that isn't right, since we haven't connected the device.
+
+The rest should default correctly. Check that it looks like this:
+
+<img  src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardManager.png">
+
+
+---
+
+## First Program!
+
+Click `File` / `Examples` / `Basics` / `Blink`
+
+Scroll down to the bottom:
+````
+// the setup function runs once when you press reset or power the board
+void setup() {
+  // initialize digital pin LED_BUILTIN as an output.
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+
+// the loop function runs over and over again forever
+void loop() {
+  digitalWrite(LED_BUILTIN, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(1000);                       // wait for a second
+  digitalWrite(LED_BUILTIN, LOW);    // turn the LED off by making the voltage LOW
+  delay(1000);                       // wait for a second
+}
+````
+
+---
+
+## Programming!
+
+Plug in the NodeMCU via the USB cable to your computer. Wait for a while to make sure the computer see's the unit and installs the driver for it. That should happen automatically. 
+
+Now check the `Tools` menu to see if the `Port:` setting has changed. The new port is your NodeMCU. If it doesn't show up, please ask for help.
+
+Click `Sketch` / `Upload` or press Ctrl+U or click the Arrow icon next to the Check icon at the top of the editor window.  
+
+---
+
