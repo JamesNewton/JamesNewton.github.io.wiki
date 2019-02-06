@@ -132,7 +132,9 @@ Plug in the NodeMCU via the USB cable to your computer. Wait for a while to make
 
 Now check the `Tools` menu to see if the `Port:` setting has changed. The new port is your NodeMCU so select that if it isn't already. If it doesn't show up, please ask for help.
 
-Click `Sketch` / `Upload` or press Ctrl+U or click the Arrow icon next to the Check icon at the top of the editor window.  
+Click `Sketch` / `Upload` or press Ctrl+U or click the Arrow icon next to the Check icon at the top of the editor window. 
+
+<img width=480 src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoUpload.png"> 
 
 ---
 
