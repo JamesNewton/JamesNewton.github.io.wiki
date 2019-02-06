@@ -167,3 +167,25 @@ Learn more about "for" in "Flow Control Statements" or<br>
 http://arduino.cc/en/Reference/For or http://jsbin.com/lesasidu/1/edit
 
 ---
+
+## Heartbeat
+
+CHALLENGE!
+
+Edit the program to pulse twice, pause, and repeat. Like a heartbeat.
+
+Hint: Add a delay at the end. You could just copy the 2 for loops and paste them in twice, but you could also just add a big for loop around all of it, and . 
+
+---
+
+## What Goes Wrong
+
+1. Mismatched {}, [], (). If you put your cursor on one, the matching one will be highlighted. Did the highlight show up were it should?
+2. Slight spelling or typing errors. A single missing `;` will mess everything up, make sure every line, except for empty lines or those that end with { or } have a `;`. Correctly spelled stuff will highlight. e.g. 
+````C++
+void test();
+v0id test();
+````
+3. Silly stuff. Unit's not plugged in all the way, cable defective, wrong device selected on Tools / Board:, wrong port, phase of the moon, techo-gods need a small appliance sacrificed to them. 
+
+---
