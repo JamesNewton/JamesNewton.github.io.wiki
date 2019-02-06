@@ -1,20 +1,17 @@
 ## Introduction to Arduino w/ ESP-8266
-
-_If you haven't, please goto:<br>_
-_www.arduino.cc <br>_
-_and click "Software", "Downloads", then scroll down and install the IDE._
+### Part 1: Blink!
 
 [Presentation](https://jamesnewton.github.io/class/presentESP8266blink.html), [Source](https://github.com/JamesNewton/JamesNewton.github.io/wiki/esp8266blink)
 
----
+2019/03/09 San Diego CoLab
 
-### Part 1: Blink!
-
-Learn to program an Arduino compatible ESP-8266 micro-controller to blink a lights with any pattern you can imagine. 
-<br>And... **CONTROL THE WORLD!!!**
+Learn to program an Arduino compatible ESP-8266 micro-controller to blink a light with any pattern you can imagine. 
+<br>And... **CONTROL THE WORLD!!!** :cough: No really, because if you can blink a light, you can tape the unit with it's LED in front of a [light](https://www.amazon.com/Woods-59407-Indoor-Sensor-Control/dp/B003Z3U7JS/ref=pd_sim_hi_5) or [motion activated](https://www.amazon.com/WESTEK-Indoor-Activated-Control-MLC12BC-4/dp/B0128U0GOY/ref=sr_1_1) outlet to control anything you can plug in. Pump? Fan? Light?. In the next class, we will learn how to make things move with RC Servos. 
 
 What you need:
-- A PC with a USB port and micro B cable, web browser / internet, which can run the Arduino IDE (we'll help you install that)
+- A PC with a USB port and micro B cable, web browser / internet, and the Arduino IDE. _If you haven't, please goto:<br>_
+_www.arduino.cc <br>_
+_and click "Software", "Downloads", then scroll down and install the version of the IDE for your operating system._
 - Know how to [work with files](http://www.teacherclick.com/winxp/t_4_1.htm), [create a folder](http://www.teacherclick.com/winxp/t_4_3.htm), Copy and Paste Files, etc...
 - Know basic text editing, like copying and pasting text, etc...
 - A very solid understanding that YOU are perfectly capable, and all the weird problems you run into are caused by poorly written programs, bad cables, and other random junk. 
@@ -57,10 +54,13 @@ http://www.instructables.com/id/20-Unbelievable-Arduino-Projects/
 
 ## ESP-8266 / NodeMCU
 
-The ESP-8266 is a closed source device that was never intended to be an Arduino programmable unit. Hackers reverse engineered it and found a way to make it work. It not only has all the standard Arduino IO stuff, but it also has WiFi! As it, it can connect to WiFi, it can _provide_ WiFi... it can even serve web pages! Yeah, it's a _Web Server_ for $5. But it doesn't have a USB connector.
+The ESP-8266 is a closed source device that was never intended to be an Arduino programmable unit. Hackers reverse engineered it and found a way to make it work. It not only has all the standard Arduino IO stuff, but it also has WiFi! As it, it can connect to WiFi, it can _provide_ WiFi... it can even serve web pages! 
 
-The ESP-8266 "ESP-12" version was added to an open source PCB called "NodeMCU" which adds on the USB connector, and LED, and a few other cool things. Makes it easy for us to work with it. 
+Yeah, it's a _Web Server_ for $5. 
 
+But it doesn't have a USB connector. So the ESP-8266 "ESP-12" version was added to an open source PCB called "NodeMCU" which adds on the USB connector, and LED, and a few other cool things; makes it easy for us to work with it. 
+
+For (a lot) more, see:<br>
 http://techref.massmind.org/techref/esp-8266.htm 
 
 ---
@@ -86,7 +86,7 @@ Once it's installed, start it, and update the boards:
 
 - Click `Tools`, `Board: (whatever)` and `Boards Manager`. Let it load, then search for "esp8266", click it and install it. 
 
-<img width=320 src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsESP8266.png">
+<img width=480 src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsESP8266.png">
 
 ---
 
@@ -101,7 +101,6 @@ The `Port:` should be greyed out, or it should show something that isn't right, 
 The rest should default correctly. Check that it looks like this:
 
 <img width=590 src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardManager.png">
-
 
 ---
 
@@ -139,3 +138,32 @@ Click `Sketch` / `Upload` or press Ctrl+U or click the Arrow icon next to the Ch
 
 ---
 
+## SOS
+
+CHALLENGE!
+
+Edit the program to blink out SOS. That is three short blinks, three long blinks, and then three short again. 
+
+Hint: Copy and paste the lines inside the loop, then change the delay numbers to make a long blink and a short blink. 
+
+---
+
+## Pulsing vs Blinking
+
+Change the loop() so it looks like this: (copy from here, paste in)
+````
+void loop() {
+ for (int i=0; i<256; i++) { //arduino.cc/en/Reference/For
+   analogWrite(LED_BUILTIN, i);  // PWM from 0 to 255 (max)
+   delay(5); //notice how short the delay is? 5*255=1275
+ } //it's short because we are delaying 255 times.
+ for (int i=255; i>=0; i--) {
+   analogWrite(LED_BUILTIN, i);  // PWM from 255 (max) to 0
+   delay(5);
+ }
+}
+````
+Learn more about "for" in "Flow Control Statements" or<br>
+http://arduino.cc/en/Reference/For or http://jsbin.com/lesasidu/1/edit
+
+---
