@@ -1,19 +1,17 @@
-## Introduction to Arduino w/ ESP-8266
-### Part 1: Blink!
+### Arduino w/ ESP-8266, Part 1: Blink!
 
 [Presentation](https://jamesnewton.github.io/class/presentESP8266blink.html), [Source](https://github.com/JamesNewton/JamesNewton.github.io/wiki/esp8266blink)
 
 2019/03/09 San Diego CoLab
 
 Learn to program an Arduino compatible ESP-8266 micro-controller to blink a light with any pattern you can imagine. 
-<br>And... **CONTROL THE WORLD!!!** :cough: No really, because if you can blink a light, you can tape the unit with it's LED in front of a [light](https://www.amazon.com/Woods-59407-Indoor-Sensor-Control/dp/B003Z3U7JS/ref=pd_sim_hi_5) or [motion activated](https://www.amazon.com/WESTEK-Indoor-Activated-Control-MLC12BC-4/dp/B0128U0GOY/ref=sr_1_1) outlet to control anything you can plug in. Pump? Fan? Light?. In the next class, we will learn how to make things move with RC Servos. 
+And... **CONTROL THE WORLD!!!** No really, because if you can blink a light, you can tape the unit with it's LED in front of a [light](https://www.amazon.com/Woods-59407-Indoor-Sensor-Control/dp/B003Z3U7JS/ref=pd_sim_hi_5) or [motion activated](https://www.amazon.com/WESTEK-Indoor-Activated-Control-MLC12BC-4/dp/B0128U0GOY/ref=sr_1_1) outlet to control anything you can plug in. Pump? Fan? Light?. In the next class, we will learn how to make things move with RC Servos. 
 
 What you need:
-- A PC with a USB port and micro B cable, web browser / internet, and the Arduino IDE. _If you haven't, please goto:<br>_
-_www.arduino.cc <br>_
-_and click "Software", "Downloads", then scroll down and install the version of the IDE for your operating system._
-- Know how to [work with files](http://www.teacherclick.com/winxp/t_4_1.htm), [create a folder](http://www.teacherclick.com/winxp/t_4_3.htm), Copy and Paste Files, etc...
-- Know basic text editing, like copying and pasting text, etc...
+- A PC with a USB port and micro B cable, web browser / internet, and the Arduino IDE from <br>_www.arduino.cc <br>_
+_click "Software", "Downloads", scroll down and download / install._
+- How to [work with files](http://www.teacherclick.com/winxp/t_4_1.htm), [create a folder](http://www.teacherclick.com/winxp/t_4_3.htm), Copy and Paste Files, etc...
+- Basic text editing, like copying and pasting text, etc...
 - A very solid understanding that YOU are perfectly capable, and all the weird problems you run into are caused by poorly written programs, bad cables, and other random junk. 
 
 ---
