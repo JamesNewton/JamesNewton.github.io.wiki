@@ -2,6 +2,10 @@
 
 [Presentation](https://jamesnewton.github.io/class/presentESP8266servo.html), [Source](https://github.com/JamesNewton/JamesNewton.github.io/wiki/esp8266servo)
 
+2019/03/16 San Diego CoLab
+
+Lights are great, but to really control the world, we need to make stuff move! 
+
 ---
 
 ### Servos
@@ -41,19 +45,28 @@ https://www.youtube.com/watch?v=Zf5mRlO-N38
 ---
 
 ### Code
-Starting with your blink code (File / Save as..., give it a new name), at the top, add:
-````
+````C++
 #include <Servo.h> //Bring in the servo library
 Servo myServo; //deliberately 
+
+void setup() {
+  // put your setup code here, to run once:
+  pinMode(LED_BUILTIN, OUTPUT);
+  myServo.attach(D0); // attaches the servo on D0 / GPIO16
+}
+
+#define HIGHEST 180 //RC Servos usually move about 180 degrees
+#define LOWEST 0
+void loop() { //arduino.cc/en/Reference/For
+ for (int i=LOWEST; i<HIGHEST+1; i++) { //i will go from low to high
+   myServo.write(i);
+   delay(10); //notice how short the delay is? 10*180=1800mS
+   } //do it HIGHEST - LOWEST times.
+ for (int i=HIGHEST; i>=LOWEST; i--) { //Back down again
+   myServo.write(i);
+   delay(7);
+   }
+ }
 ````
-In your setup() add:
-````
- myServo.attach(D0); // attaches the servo on D0
-````
-In the loop() change the analogWrite lines to:
-````
-myServo.write(i);
-````
-Note: If you have a HIGHEST value change it from 1023 to 180 and LOWEST to 0. Servos can only go to 180 degrees.
 
 ---
