@@ -5,7 +5,7 @@
 2019/03/09 San Diego CoLab
 
 Learn to program an Arduino compatible ESP-8266 micro-controller to blink a light with any pattern you can imagine. 
-And... **CONTROL THE WORLD!!!** No really, because if you can blink a light, you can tape the unit with it's LED in front of a [light](https://www.amazon.com/Woods-59407-Indoor-Sensor-Control/dp/B003Z3U7JS/ref=pd_sim_hi_5) or [motion activated](https://www.amazon.com/WESTEK-Indoor-Activated-Control-MLC12BC-4/dp/B0128U0GOY/ref=sr_1_1) outlet to control anything you can plug in. Pump? Fan? Light?. In the next class, we will learn how to make things move with RC Servos. 
+And... **CONTROL THE WORLD!!!** No really, because if you can blink a light, you can tape the unit with it's LED in front of a [light](https://www.amazon.com/Woods-59407-Indoor-Sensor-Control/dp/B003Z3U7JS/ref=pd_sim_hi_5) or [motion activated](https://www.amazon.com/WESTEK-Indoor-Activated-Control-MLC12BC-4/dp/B0128U0GOY/ref=sr_1_1) outlet to control anything you can plug in. Pump? Fan? Light?. Doomsday machine! In the next class, we will learn how to make things move with RC Servos. 
 
 What you need:
 - A PC with a USB port and micro B cable, web browser / internet, and the Arduino IDE from <br>_www.arduino.cc <br>_
