@@ -174,7 +174,8 @@ http://arduino.cc/en/Reference/For or http://jsbin.com/lesasidu/1/edit
 So analogWrite is actually putting out digital signals: Fully on or fully off. 
 But it's switching between on and off so fast that a) you can't see it b) the light looks partly off (or partly on). Using this fast Pulse Width Modulation, or PWM, we can "fake" any analog signal. *
 
-<img src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/pwm.png"> 
+<img src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/pwm.png">
+ 
 ---
 
 ## Heartbeat
@@ -183,7 +184,9 @@ CHALLENGE!
 
 Edit the program to pulse twice, pause, and repeat. Like a heartbeat.
 
-Hint: Add a delay at the end. You could just copy the 2 for loops and paste them in twice, but you could also just add a big for loop around all of it, and . 
+Hint: Add a delay at the end. You could just copy the 2 for loops and paste them in twice, but you could also just add a big for loop around all of it, and use a different index (like "j" instead of "i"). 
+
+Note: PWM is also used to control RC servos; their position is controlled by the duty cycle. Actually, it's PPM (Pulse Position Modulation) but the difference is slight: Only the one time matters, not the percentage, and they use a slower frequency, 50Hz. On the ESP, we can actually change the PWM frequency with `analogWriteFreq(new_frequency)`. But there is a better system, which we will learn in the next lesson.
 
 ---
 
