@@ -152,16 +152,18 @@ Hint: Copy and paste the lines inside the loop, then change the delay numbers to
 
 Change the loop() so it looks like this: (copy from here, paste in)
 ````
-void loop() {
- for (int i=0; i<256; i++) { //arduino.cc/en/Reference/For
-   analogWrite(LED_BUILTIN, i);  // PWM from 0 to 255 (max)
-   delay(5); //notice how short the delay is? 5*255=1275
- } //it's short because we are delaying 255 times.
- for (int i=255; i>=0; i--) {
-   analogWrite(LED_BUILTIN, i);  // PWM from 255 (max) to 0
-   delay(5);
+#define HIGHEST 1023
+#define LOWEST 0
+void loop() { //arduino.cc/en/Reference/For
+ for (int i=LOWEST; i<HIGHEST+1; i++) { i will go from low to high
+   analogWrite(LED_BUILTIN, i);  // PWM out the current value of i
+   delay(2); //notice how short the delay is? 2*1023=2046
+   } //do it HIGHEST - LOWEST times.
+ for (int i=HIGHEST; i>=LOWEST; i--) { Back down again
+   analogWrite(LED_BUILTIN, i);  // PWM back down 
+   delay(2);
+   }
  }
-}
 ````
 Learn more about "for" in "Flow Control Statements" or<br>
 http://arduino.cc/en/Reference/For or http://jsbin.com/lesasidu/1/edit
