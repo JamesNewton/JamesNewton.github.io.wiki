@@ -152,7 +152,7 @@ Hint: Copy and paste the lines inside the loop, then change the delay numbers to
 
 Change the loop() so it looks like this: (copy from here, paste in)
 ````
-#define HIGHEST 1023
+#define HIGHEST 1023 //on ESP, 1023 is max for analogWrite (not 255)
 #define LOWEST 0
 void loop() { //arduino.cc/en/Reference/For
  for (int i=LOWEST; i<HIGHEST+1; i++) { i will go from low to high
