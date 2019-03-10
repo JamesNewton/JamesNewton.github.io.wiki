@@ -155,11 +155,11 @@ Change the loop() so it looks like this: (copy from here, paste in)
 #define HIGHEST 1023 //on ESP, 1023 is max for analogWrite (not 255)
 #define LOWEST 0
 void loop() { //arduino.cc/en/Reference/For
- for (int i=LOWEST; i<HIGHEST+1; i++) { i will go from low to high
+ for (int i=LOWEST; i<HIGHEST+1; i++) { //i will go from low to high
    analogWrite(LED_BUILTIN, i);  // PWM out the current value of i
    delay(2); //notice how short the delay is? 2*1023=2046
    } //do it HIGHEST - LOWEST times.
- for (int i=HIGHEST; i>=LOWEST; i--) { Back down again
+ for (int i=HIGHEST; i>=LOWEST; i--) { //Back down again
    analogWrite(LED_BUILTIN, i);  // PWM back down 
    delay(2);
    }
@@ -168,6 +168,13 @@ void loop() { //arduino.cc/en/Reference/For
 Learn more about "for" in "Flow Control Statements" or<br>
 http://arduino.cc/en/Reference/For or http://jsbin.com/lesasidu/1/edit
 
+---
+## PWM Pulse Width Modulation
+
+So analogWrite is actually putting out digital signals: Fully on or fully off. 
+But it's switching between on and off so fast that a) you can't see it b) the light looks partly off (or partly on). Using this fast Pulse Width Modulation, or PWM, we can "fake" any analog signal. *
+
+<img src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/pwm.png"> 
 ---
 
 ## Heartbeat
