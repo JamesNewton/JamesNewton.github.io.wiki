@@ -33,11 +33,13 @@ To connect a servo, you need three pins:
 
 To connect a servo to the NodeMCU, we can use these 3 row by 4 headers:<br>
 https://www.mouser.com/ProductDetail/200-TSW10407TT (the picture is wrong, it has 3 rows)<br>
-And solder them on. To learn to solder, we can [solder up a maker badge](https://docs.google.com/presentation/d/1PdBjzb4A0RuLg10d29H5ZrAgNqG1oetHvpUq_SITPqM/pub?start%3Dfalse%26loop%3Dfalse%26delayms%3D3000&sa=D&usg=AFQjCNG7XusvFwx13Mc821p9Z7W2RIwNiA&slide=id.p)
+And solder them on. [video](https://photos.app.goo.gl/PdpntQ1zfvdQ6am27). To learn to solder, we can [solder up a maker badge](https://docs.google.com/presentation/d/1PdBjzb4A0RuLg10d29H5ZrAgNqG1oetHvpUq_SITPqM/pub?start%3Dfalse%26loop%3Dfalse%26delayms%3D3000&sa=D&usg=AFQjCNG7XusvFwx13Mc821p9Z7W2RIwNiA&slide=id.p)
 
 1. Solder the bottom row to the D0-D3 pins on the NodeMCU. 
 2. Solder a red wire to each pin in the center row and the other end to the "Vin" pin.
 3. Solder a black wire to each pin in the top row and the other end to a "GND" pin.
+ 
+<img width=480 src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/NodeMCUServo.jpg">
 
 P.S. For the standard Arduino, or anything with female headers, you can use this hack instead:<br>
 https://www.youtube.com/watch?v=Zf5mRlO-N38
