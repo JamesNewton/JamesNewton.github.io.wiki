@@ -38,7 +38,7 @@ https://www.mouser.com/ProductDetail/200-TSW10407TT (the picture is wrong, it ha
 2. Solder a red wire to each pin in the center row and the other end to the "Vin" pin.
 3. Solder a black wire to each pin in the top row and the other end to a "GND" pin.
  
-<img width=480 src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/NodeMCUServo.jpg">
+<a href="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/NodeMCUServo.jpg"><img width=480 src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/NodeMCUServo.jpg"></a>
 
 P.S. For the standard Arduino, or anything with female headers, you can use this hack instead:<br>
 https://www.youtube.com/watch?v=Zf5mRlO-N38
