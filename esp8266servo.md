@@ -46,6 +46,7 @@ https://www.youtube.com/watch?v=Zf5mRlO-N38
 ---
 
 ### Code
+Based on the [LED pulse](https://github.com/JamesNewton/JamesNewton.github.io/wiki/esp8266blink#pulsing-vs-blinking) code from [the prior session](https://github.com/JamesNewton/JamesNewton.github.io/wiki/esp8266blink)
 ````C++
 #include <Servo.h> //Bring in the servo library
 Servo myServo; //deliberately 
