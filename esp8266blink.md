@@ -71,9 +71,9 @@ http://techref.massmind.org/techref/esp-8266.htm
 
 ## Arduino IDE 
 
-<a href="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsManager.png"><img width=240 src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsManager.png" align="right" style="align: right;"></a>Download the IDE (Integrated Development Environment) from:<BR>
-https://www.arduino.cc/en/main/software <br>
-And install it on your PC. If it's taking too long, we can install it quickly via USB FLASH drive.
+<a href="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsManager.png"><img width=240 src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsManager.png" align="right" style="align: right;"></a>Download the 1.8.x version of the IDE (Integrated Development Environment) from:<BR>
+https://www.arduino.cc/en/software#legacy-ide-18x Scroll down to "Legacy IDE (1.8.X)". <br>
+And install it on your PC. We can't use the 2.0 version because it no longer supports download of files into the onboard file system.
 
 Once it's installed, start it, and update the boards:
 - Click `File`, `Preferences` and go to `Additional Board Manager URLs`
@@ -85,6 +85,19 @@ Once it's installed, start it, and update the boards:
 - Click `Tools`, `Board: (whatever)` and `Boards Manager`. Let it load, then search for "esp8266", click it and install it. 
 
 <img width=480 src="https://raw.githubusercontent.com/JamesNewton/JamesNewton.github.io/master/class/presentESP8266blink/ArduinoBoardsESP8266.png">
+
+---
+
+### Ping!
+
+Download this file:
+https://github.com/jshaw/NewPingESP8266/archive/refs/heads/master.zip
+
+
+Under Sketch > Include Library > Add .zip library, go to the Downloads folder and select the master.zip file you just downloaded. 
+
+Once that finishes, you can check under Sketch > Include Library and then scroll down to ensure "NewPingESP8266-master" shows up.
+
 
 ---
 
