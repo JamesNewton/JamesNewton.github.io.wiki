@@ -88,19 +88,6 @@ Once it's installed, start it, and update the boards:
 
 ---
 
-### Ping!
-
-Download this file:
-https://github.com/jshaw/NewPingESP8266/archive/refs/heads/master.zip
-
-
-Under Sketch > Include Library > Add .zip library, go to the Downloads folder and select the master.zip file you just downloaded. 
-
-Once that finishes, you can check under Sketch > Include Library and then scroll down to ensure "NewPingESP8266-master" shows up.
-
-
----
-
 ## NodeMCU, I choose YOU!
 
 Click `Tools`, `Board: (whatever)` again and change it to `NodeMCU 1.0 (ESP-12E Module`
